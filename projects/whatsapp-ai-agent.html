@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WhatsApp AI agent | Luis Davila</title>
+<meta name="description" content="A WhatsApp assistant built with n8n, Gemini and the Meta Cloud API.">
+<meta name="theme-color" content="#14161a">
+<link rel="canonical" href="https://mrdatag.github.io/projects/whatsapp-ai-agent.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Luis Davila">
+<meta property="og:title" content="WhatsApp AI agent | Luis Davila">
+<meta property="og:description" content="A WhatsApp assistant built with n8n, Gemini and the Meta Cloud API.">
+<meta property="og:url" content="https://mrdatag.github.io/projects/whatsapp-ai-agent.html">
+<meta property="og:image" content="https://mrdatag.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Luis Davila, Data and AI Engineer. Databricks, Azure, Python, SQL.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="WhatsApp AI agent | Luis Davila">
+<meta name="twitter:description" content="A WhatsApp assistant built with n8n, Gemini and the Meta Cloud API.">
+<meta name="twitter:image" content="https://mrdatag.github.io/assets/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&family=Atkinson+Hyperlegible+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="container">
+    <a class="wordmark" href="../index.html">Luis Davila</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#tools">Tools</a></li>
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#consulting">Consulting</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+      <li><a class="btn btn--primary" href="../index.html#resume">Resume</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+<section class="case-head">
+  <div class="container">
+    <a class="crumb" href="../index.html#projects">Back to projects</a>
+    <h1>WhatsApp AI agent</h1>
+    <p class="lead">A WhatsApp assistant built with n8n, Gemini and the Meta Cloud API.</p>
+    <div class="actions">
+      <!-- TODO(Luis): add a repository or demo link once one can be public -->
+      <a class="btn" href="../index.html#contact">Contact</a>
+    </div>
+  </div>
+</section>
+<div class="container case-body">
+  <section class="case-block"><h2>Problem</h2><div><p>Customers already message businesses on WhatsApp. This demo shows an AI assistant that answers those messages inside WhatsApp, with the logic in a visual n8n workflow.</p>
+      <!-- TODO(Luis): confirm the use case (e.g. FAQ, booking, lead capture) and the problem it solves. --></div></section>
+  <section class="case-block case-block--wide"><h2>Architecture</h2>
+    <figure class="diagram" style="margin:0" tabindex="0" role="group" aria-label="Architecture diagram, scrollable"><svg viewBox="0 0 684 68" role="img" aria-label="Architecture: a WhatsApp message arrives through the Meta Cloud API, is handled by an n8n workflow, and Gemini generates the reply" xmlns="http://www.w3.org/2000/svg"><text class="col-label" x="8" y="14">Channel</text><g class="node "><rect x="8" y="26" width="140" height="34" rx="6"/><text x="20" y="47">WhatsApp user</text></g><path class="arrow" d="M148 43H166M166 43V43M166 43H178"/><path class="arrow-head" d="M184 43l-7 -4v8z"/><text class="col-label" x="184" y="14">Messaging</text><g class="node inst"><rect x="184" y="26" width="140" height="34" rx="6"/><text x="196" y="47">Meta Cloud API</text></g><path class="arrow" d="M324 43H342M342 43V43M342 43H354"/><path class="arrow-head" d="M360 43l-7 -4v8z"/><text class="col-label" x="360" y="14">Workflow</text><g class="node inst"><rect x="360" y="26" width="140" height="34" rx="6"/><text x="372" y="47">n8n</text></g><path class="arrow" d="M500 43H518M518 43V43M518 43H530"/><path class="arrow-head" d="M536 43l-7 -4v8z"/><text class="col-label" x="536" y="14">Model</text><g class="node person"><rect x="536" y="26" width="140" height="34" rx="6"/><text x="548" y="47">Gemini</text></g></svg></figure>
+    <!-- TODO(Luis): confirm the flow (webhook in, Gemini call, reply out), and add any extra nodes: memory, tools, CRM, handoff to a human. -->
+  </section>
+  <section class="case-block"><h2>Tools</h2><ul class="tags" style="margin:0;padding:0"><li>n8n</li><li>Gemini</li><li>Meta Cloud API</li></ul></section>
+  <section class="case-block"><h2>What I built</h2><div><ul class="plain"><li>A WhatsApp assistant wired to the Meta Cloud API.</li><li>An n8n workflow that passes each conversation to Gemini and returns the answer.</li></ul><!-- TODO(Luis): list what you built (prompt design, memory, guardrails, escalation), add a screen recording or screenshots, and a repo link if one can be public. --></div></section>
+  <section class="case-block"><h2>Source</h2><div><p>No public repository for this demo.</p></div></section>
+</div>
+</main>
+<footer class="footer">
+  <div class="container">
+    <span>&copy; <span id="year">2026</span> Luis Davila</span>
+    <ul>
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#resume">Resume</a></li>
+      <li><a href="https://github.com/MrDataG" rel="noopener noreferrer" target="_blank">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/LINKEDIN_TODO" rel="noopener noreferrer" target="_blank">LinkedIn</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>

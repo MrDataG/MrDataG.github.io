@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EPC Supply Chain Intelligence Platform | Luis Davila</title>
+<meta name="description" content="An end-to-end data engineering project that simulates an EPC supply chain platform using Python, SQL, Databricks and Power BI.">
+<meta name="theme-color" content="#14161a">
+<link rel="canonical" href="https://mrdatag.github.io/projects/epc-supply-chain.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Luis Davila">
+<meta property="og:title" content="EPC Supply Chain Intelligence Platform | Luis Davila">
+<meta property="og:description" content="An end-to-end data engineering project that simulates an EPC supply chain platform using Python, SQL, Databricks and Power BI.">
+<meta property="og:url" content="https://mrdatag.github.io/projects/epc-supply-chain.html">
+<meta property="og:image" content="https://mrdatag.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Luis Davila, Data and AI Engineer. Databricks, Azure, Python, SQL.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="EPC Supply Chain Intelligence Platform | Luis Davila">
+<meta name="twitter:description" content="An end-to-end data engineering project that simulates an EPC supply chain platform using Python, SQL, Databricks and Power BI.">
+<meta name="twitter:image" content="https://mrdatag.github.io/assets/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&family=Atkinson+Hyperlegible+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="container">
+    <a class="wordmark" href="../index.html">Luis Davila</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#tools">Tools</a></li>
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#consulting">Consulting</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+      <li><a class="btn btn--primary" href="../index.html#resume">Resume</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+<section class="case-head">
+  <div class="container">
+    <a class="crumb" href="../index.html#projects">Back to projects</a>
+    <h1>EPC Supply Chain Intelligence Platform</h1>
+    <p class="lead">An end-to-end data engineering project that simulates an EPC supply chain platform using Python, SQL, Databricks and Power BI.</p>
+    <div class="actions">
+      <a class="btn btn--primary" href="https://github.com/MrDataG/epc-supply-chain-intelligence" rel="noopener noreferrer" target="_blank">View repository</a>
+      <a class="btn" href="../index.html#contact">Contact</a>
+    </div>
+  </div>
+</section>
+<div class="container case-body">
+  <section class="case-block"><h2>Problem</h2><div><p>An EPC business runs on purchase orders, vendor records and commodity prices that live in different systems. This project asks one question: what does a clean, repeatable pipeline look like that turns those three sources into spend, on-time-delivery and price-variance tables ready for reporting?</p>
+      <p class="note">The data is generated for the project; no real company data is involved.</p>
+      <!-- TODO(Luis): confirm or reword the problem statement; the repo README only has a one-line description. --></div></section>
+  <section class="case-block case-block--wide"><h2>Architecture</h2>
+    <figure class="diagram" style="margin:0" tabindex="0" role="group" aria-label="Architecture diagram, scrollable"><svg viewBox="0 0 1036 160" role="img" aria-label="Architecture: three sources are ingested with Python into bronze, transformed to silver and gold on Databricks, and reported in Power BI" xmlns="http://www.w3.org/2000/svg"><text class="col-label" x="8" y="14">Sources</text><g class="node "><rect x="8" y="26" width="140" height="34" rx="6"/><text x="20" y="47">ERP orders</text></g><g class="node "><rect x="8" y="72" width="140" height="34" rx="6"/><text x="20" y="93">Vendor master</text></g><g class="node "><rect x="8" y="118" width="140" height="34" rx="6"/><text x="20" y="139">Market prices</text></g><path class="arrow" d="M148 43H166M148 89H166M148 135H166M166 43V135M166 66H178M166 112H178"/><path class="arrow-head" d="M184 66l-7 -4v8z"/><path class="arrow-head" d="M184 112l-7 -4v8z"/><text class="col-label" x="184" y="14">Ingestion (Python)</text><g class="node inst"><rect x="184" y="49" width="140" height="34" rx="6"/><text x="196" y="70">Extractors</text></g><g class="node inst"><rect x="184" y="95" width="140" height="34" rx="6"/><text x="196" y="116">ADLS loader</text></g><path class="arrow" d="M324 66H342M324 112H342M342 66V112M342 89H354"/><path class="arrow-head" d="M360 89l-7 -4v8z"/><text class="col-label" x="360" y="14">Bronze</text><g class="node "><rect x="360" y="72" width="140" height="34" rx="6"/><text x="372" y="93">Raw parquet</text></g><path class="arrow" d="M500 89H518M518 66V112M518 66H530M518 112H530"/><path class="arrow-head" d="M536 66l-7 -4v8z"/><path class="arrow-head" d="M536 112l-7 -4v8z"/><text class="col-label" x="536" y="14">Silver</text><g class="node inst"><rect x="536" y="49" width="140" height="34" rx="6"/><text x="548" y="70">Purchase orders</text></g><g class="node inst"><rect x="536" y="95" width="140" height="34" rx="6"/><text x="548" y="116">Vendors</text></g><path class="arrow" d="M676 66H694M676 112H694M694 43V135M694 43H706M694 89H706M694 135H706"/><path class="arrow-head" d="M712 43l-7 -4v8z"/><path class="arrow-head" d="M712 89l-7 -4v8z"/><path class="arrow-head" d="M712 135l-7 -4v8z"/><text class="col-label" x="712" y="14">Gold</text><g class="node inst"><rect x="712" y="26" width="140" height="34" rx="6"/><text x="724" y="47">Spend</text></g><g class="node inst"><rect x="712" y="72" width="140" height="34" rx="6"/><text x="724" y="93">On-time delivery</text></g><g class="node inst"><rect x="712" y="118" width="140" height="34" rx="6"/><text x="724" y="139">Price variance</text></g><path class="arrow" d="M852 43H870M852 89H870M852 135H870M870 43V135M870 89H882"/><path class="arrow-head" d="M888 89l-7 -4v8z"/><text class="col-label" x="888" y="14">Reporting</text><g class="node person"><rect x="888" y="72" width="140" height="34" rx="6"/><text x="900" y="93">Power BI</text></g></svg></figure>
+    <!-- TODO(Luis): confirm Power BI and Azure SQL roles; neither appears in the code I read (ingestion/ and pipelines/). Confirm the ADLS container layout. -->
+  </section>
+  <section class="case-block"><h2>Tools</h2><ul class="tags" style="margin:0;padding:0"><li>Python</li><li>Databricks</li><li>ADLS Gen2</li><li>Azure SQL</li><li>Power BI</li><li>Great Expectations</li><li>Pydantic</li><li>SQL</li></ul></section>
+  <section class="case-block"><h2>What I built</h2><div><ul class="plain"><li>Extractors for ERP purchase orders, plus generators for SAP-style vendor master data (<span class="measured">LFA1/LFB1</span>) and a year of daily commodity prices.</li><li>An ADLS Gen2 loader and a bronze layer written as parquet, with each record tagged by source system and entity.</li><li>A pipeline orchestrator with a command line (<span class="measured">--env</span>, <span class="measured">--source</span>, <span class="measured">--since</span>, <span class="measured">--run-date</span>). The three ingest tasks run in parallel; silver and gold run only if the stage before succeeds.</li><li>Databricks Workflows task keys for the five-task graph: three ingest tasks, <span class="measured">bronze_to_silver</span> and <span class="measured">silver_to_gold</span>.</li><li>Silver transforms for purchase orders and vendors, and gold transforms for spend, on-time delivery and price variance.</li></ul><!-- TODO(Luis): add what Great Expectations / Pydantic validate, the Power BI report contents, and any row volumes you want to state. Do not add numbers that are not in the repo. --></div></section>
+  <section class="case-block"><h2>Source</h2><div><p><a href="https://github.com/MrDataG/epc-supply-chain-intelligence" rel="noopener noreferrer" target="_blank">github.com/MrDataG/epc-supply-chain-intelligence</a></p></div></section>
+</div>
+</main>
+<footer class="footer">
+  <div class="container">
+    <span>&copy; <span id="year">2026</span> Luis Davila</span>
+    <ul>
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#resume">Resume</a></li>
+      <li><a href="https://github.com/MrDataG" rel="noopener noreferrer" target="_blank">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/LINKEDIN_TODO" rel="noopener noreferrer" target="_blank">LinkedIn</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>

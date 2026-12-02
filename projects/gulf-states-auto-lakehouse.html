@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auto dealership lakehouse | Luis Davila</title>
+<meta name="description" content="An end-to-end lakehouse pipeline using PySpark, Delta Lake and Databricks, organised as a bronze, silver and gold medallion for dealership sales analytics.">
+<meta name="theme-color" content="#14161a">
+<link rel="canonical" href="https://mrdatag.github.io/projects/gulf-states-auto-lakehouse.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Luis Davila">
+<meta property="og:title" content="Auto dealership lakehouse | Luis Davila">
+<meta property="og:description" content="An end-to-end lakehouse pipeline using PySpark, Delta Lake and Databricks, organised as a bronze, silver and gold medallion for dealership sales analytics.">
+<meta property="og:url" content="https://mrdatag.github.io/projects/gulf-states-auto-lakehouse.html">
+<meta property="og:image" content="https://mrdatag.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Luis Davila, Data and AI Engineer. Databricks, Azure, Python, SQL.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Auto dealership lakehouse | Luis Davila">
+<meta name="twitter:description" content="An end-to-end lakehouse pipeline using PySpark, Delta Lake and Databricks, organised as a bronze, silver and gold medallion for dealership sales analytics.">
+<meta name="twitter:image" content="https://mrdatag.github.io/assets/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&family=Atkinson+Hyperlegible+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="container">
+    <a class="wordmark" href="../index.html">Luis Davila</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#tools">Tools</a></li>
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#consulting">Consulting</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+      <li><a class="btn btn--primary" href="../index.html#resume">Resume</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+<section class="case-head">
+  <div class="container">
+    <a class="crumb" href="../index.html#projects">Back to projects</a>
+    <h1>Auto dealership lakehouse</h1>
+    <p class="lead">An end-to-end lakehouse pipeline using PySpark, Delta Lake and Databricks, organised as a bronze, silver and gold medallion for dealership sales analytics.</p>
+    <div class="actions">
+      <a class="btn btn--primary" href="https://github.com/MrDataG/gulf-states-auto-lakehouse" rel="noopener noreferrer" target="_blank">View repository</a>
+      <a class="btn" href="../index.html#contact">Contact</a>
+    </div>
+  </div>
+</section>
+<div class="container case-body">
+  <section class="case-block"><h2>Problem</h2><div><p>Dealership sales, inventory and customer data need to become answers: which dealers and models sell, how fast inventory turns, and who the most valuable customers are. This project builds that path on a medallion lakehouse.</p>
+      <p class="note">The data is produced by a generator script in the repo.</p>
+      <!-- TODO(Luis): confirm this is a personal/simulated project and reword the problem if you prefer. --></div></section>
+  <section class="case-block case-block--wide"><h2>Architecture</h2>
+    <figure class="diagram" style="margin:0" tabindex="0" role="group" aria-label="Architecture diagram, scrollable"><svg viewBox="0 0 684 252" role="img" aria-label="Architecture: a data generator feeds a bronze layer, three silver tables and five gold tables" xmlns="http://www.w3.org/2000/svg"><text class="col-label" x="8" y="14">Generator</text><g class="node "><rect x="8" y="118" width="140" height="34" rx="6"/><text x="20" y="139">00_data_generator</text></g><path class="arrow" d="M148 135H166M166 135V135M166 135H178"/><path class="arrow-head" d="M184 135l-7 -4v8z"/><text class="col-label" x="184" y="14">Bronze</text><g class="node inst"><rect x="184" y="118" width="140" height="34" rx="6"/><text x="196" y="139">01_bronze_layer</text></g><path class="arrow" d="M324 135H342M342 89V181M342 89H354M342 135H354M342 181H354"/><path class="arrow-head" d="M360 89l-7 -4v8z"/><path class="arrow-head" d="M360 135l-7 -4v8z"/><path class="arrow-head" d="M360 181l-7 -4v8z"/><text class="col-label" x="360" y="14">Silver</text><g class="node inst"><rect x="360" y="72" width="140" height="34" rx="6"/><text x="372" y="93">silver_sales</text></g><g class="node inst"><rect x="360" y="118" width="140" height="34" rx="6"/><text x="372" y="139">silver_inventory</text></g><g class="node inst"><rect x="360" y="164" width="140" height="34" rx="6"/><text x="372" y="185">silver_customers</text></g><path class="arrow" d="M500 89H518M500 135H518M500 181H518M518 43V227M518 43H530M518 89H530M518 135H530M518 181H530M518 227H530"/><path class="arrow-head" d="M536 43l-7 -4v8z"/><path class="arrow-head" d="M536 89l-7 -4v8z"/><path class="arrow-head" d="M536 135l-7 -4v8z"/><path class="arrow-head" d="M536 181l-7 -4v8z"/><path class="arrow-head" d="M536 227l-7 -4v8z"/><text class="col-label" x="536" y="14">Gold</text><g class="node inst"><rect x="536" y="26" width="140" height="34" rx="6"/><text x="548" y="47">by dealer</text></g><g class="node inst"><rect x="536" y="72" width="140" height="34" rx="6"/><text x="548" y="93">by model</text></g><g class="node inst"><rect x="536" y="118" width="140" height="34" rx="6"/><text x="548" y="139">monthly revenue</text></g><g class="node inst"><rect x="536" y="164" width="140" height="34" rx="6"/><text x="548" y="185">inventory turns</text></g><g class="node inst"><rect x="536" y="210" width="140" height="34" rx="6"/><text x="548" y="231">top customers</text></g></svg></figure>
+    <!-- TODO(Luis): 04_dashboard.py was not read; add what the dashboard step shows and the tool it uses. -->
+  </section>
+  <section class="case-block"><h2>Tools</h2><ul class="tags" style="margin:0;padding:0"><li>Databricks</li><li>Delta Lake</li><li>PySpark</li></ul></section>
+  <section class="case-block"><h2>What I built</h2><div><ul class="plain"><li>A numbered script per layer: data generator, bronze, silver, gold and dashboard.</li><li>Three silver tables: <span class="measured">silver_sales</span>, <span class="measured">silver_inventory</span> and <span class="measured">silver_customers</span>.</li><li>Five gold tables written with <span class="measured">saveAsTable</span>: sales by dealer, sales by model, monthly revenue trend, inventory turnover and top customers.</li><li>Revenue and unit rankings with window functions, and customer tiers (Platinum, Gold, Silver, Bronze) set by lifetime value.</li></ul><!-- TODO(Luis): confirm bronze/silver scripts (01, 02) and the dashboard (04); the README is a one-line stub and could use this write-up. --></div></section>
+  <section class="case-block"><h2>Source</h2><div><p><a href="https://github.com/MrDataG/gulf-states-auto-lakehouse" rel="noopener noreferrer" target="_blank">github.com/MrDataG/gulf-states-auto-lakehouse</a></p></div></section>
+</div>
+</main>
+<footer class="footer">
+  <div class="container">
+    <span>&copy; <span id="year">2026</span> Luis Davila</span>
+    <ul>
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#resume">Resume</a></li>
+      <li><a href="https://github.com/MrDataG" rel="noopener noreferrer" target="_blank">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/LINKEDIN_TODO" rel="noopener noreferrer" target="_blank">LinkedIn</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>
