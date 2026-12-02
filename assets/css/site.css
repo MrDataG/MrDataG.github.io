@@ -5,11 +5,16 @@
 @import url("./tokens.css");
 @import url("./base.css");
 
+@font-face { font-family: "Host Grotesk"; font-weight: 400; font-style: normal; font-display: swap; src: url("../fonts/HostGrotesk-400.ttf") format("truetype"); }
+@font-face { font-family: "Host Grotesk"; font-weight: 500; font-style: normal; font-display: swap; src: url("../fonts/HostGrotesk-500.ttf") format("truetype"); }
+@font-face { font-family: "Atkinson Hyperlegible Mono"; font-weight: 400; font-style: normal; font-display: swap; src: url("../fonts/AtkinsonMono-400.ttf") format("truetype"); }
+@font-face { font-family: "Atkinson Hyperlegible Mono"; font-weight: 500; font-style: normal; font-display: swap; src: url("../fonts/AtkinsonMono-500.ttf") format("truetype"); }
+
 /* colourway: glacier. Blue-black ground, ice for the person, teal for the instrument. */
 :root {
   --color-paper: oklch(15.5% 0.022 258); --color-paper-2: oklch(20% 0.026 258); --color-paper-3: oklch(12.5% 0.02 258);
   --color-ink: oklch(96% 0.01 240); --color-ink-2: oklch(85% 0.02 245); --color-muted: oklch(72% 0.03 250);
-  --color-rule: oklch(30% 0.035 255); --color-rule-2: oklch(43% 0.05 250);
+  --color-rule: oklch(30% 0.035 255); --color-rule-2: oklch(54% 0.05 250);
   --color-accent: oklch(82% 0.12 220); --color-accent-ink: oklch(16% 0.04 250); --color-accent-soft: oklch(29% 0.06 230); --color-focus: oklch(82% 0.12 220);
   --color-cool: oklch(82% 0.13 175); --color-cool-soft: oklch(29% 0.05 175);
 }
@@ -166,3 +171,10 @@ a:hover { color: var(--color-accent); }
 .diagram .node text { font-size: 11px; }
 .diagram svg { min-width: 700px; }
 @media (max-width: 48rem) { .stack > div:last-child { grid-column: auto; } }
+
+/* ---------- icons ---------- */
+.icon { width: 20px; height: 20px; flex: none; }
+.contact-list li { display: flex; align-items: center; gap: var(--space-sm); }
+.contact-list .icon { color: var(--color-accent); }
+.footer a.social { display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 44px; }
+.btn .icon { width: 18px; height: 18px; }
