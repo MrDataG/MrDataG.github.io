@@ -1,9 +1,18 @@
 /* Hallmark · shape: Index-First portfolio · genre: modern-minimal · theme: Console (deal 1/3, seed personal-portfolio-data-engineer-9553·ea9c41f3·2026-12-02·r0) · job: hire · draw: manual
- * hero: Stage · nav: edge-aligned wordmark, links, one action · footer: mast · imagery: the product (real orchestrator task graph), no photographs · signature: the EPC pipeline task graph, set as an instrument reading · console: graphite
+ * hero: Stage · nav: edge-aligned wordmark, links, one action · footer: mast · imagery: the product (real orchestrator task graph), no photographs · signature: the EPC pipeline task graph, set as an instrument reading · console: glacier (custom cool colourway: ice accent, teal instrument)
  * axes: dark/grotesk-sans/chromatic-amber · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, projects grid is one lead panel plus three equal panels; the lead is set larger to carry the hierarchy */
 @import url("./tokens.css");
 @import url("./base.css");
+
+/* colourway: glacier. Blue-black ground, ice for the person, teal for the instrument. */
+:root {
+  --color-paper: oklch(15.5% 0.022 258); --color-paper-2: oklch(20% 0.026 258); --color-paper-3: oklch(12.5% 0.02 258);
+  --color-ink: oklch(96% 0.01 240); --color-ink-2: oklch(85% 0.02 245); --color-muted: oklch(72% 0.03 250);
+  --color-rule: oklch(30% 0.035 255); --color-rule-2: oklch(43% 0.05 250);
+  --color-accent: oklch(82% 0.12 220); --color-accent-ink: oklch(16% 0.04 250); --color-accent-soft: oklch(29% 0.06 230); --color-focus: oklch(82% 0.12 220);
+  --color-cool: oklch(82% 0.13 175); --color-cool-soft: oklch(29% 0.05 175);
+}
 
 /* ---------- page scale ---------- */
 :root { --container: 1160px; --measure: 62ch; }
