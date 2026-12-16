@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lawn care operations app | L. Davila</title>
 <meta name="description" content="A lightweight operations platform for small lawn care businesses to manage customers, track service visits and monitor payments, built with Flask and SQLite.">
-<meta name="theme-color" content="#0d1420">
+<meta name="theme-color" content="#171d20">
 <link rel="canonical" href="https://mrdatag.github.io/projects/lawncare-saas-app.html">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
@@ -16,12 +16,12 @@
 <meta property="og:image" content="https://mrdatag.github.io/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Data and AI Engineer. Databricks, Azure, Python, SQL.">
+<meta property="og:image:alt" content="Senior Data and AI Engineer. Databricks, Azure, Python, SQL.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Lawn care operations app | L. Davila">
 <meta name="twitter:description" content="A lightweight operations platform for small lawn care businesses to manage customers, track service visits and monitor payments, built with Flask and SQLite.">
 <meta name="twitter:image" content="https://mrdatag.github.io/assets/og-image.png">
-<link rel="preload" href="../assets/fonts/HostGrotesk-500.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="../assets/fonts/Sora-600.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="../assets/css/site.css">
 </head>
 <body>
@@ -54,13 +54,13 @@
 </section>
 <div class="container case-body">
   <section class="case-block"><h2>Problem</h2><div><p>Small lawn care businesses often track customers, visits and payments in notes and spreadsheets. This app puts those three things in one place and shows what is unpaid.</p>
-      <!-- TODO(Luis): confirm wording; it is based on the repo README sections (Overview, Problem, Solution). --></div></section>
+</div></section>
   <section class="case-block case-block--wide"><h2>Architecture</h2>
     <figure class="diagram" style="margin:0" tabindex="0" role="group" aria-label="Architecture diagram, scrollable"><svg viewBox="0 0 508 68" role="img" aria-label="Architecture: HTML and CSS templates are served by a Flask app that stores data in SQLite" xmlns="http://www.w3.org/2000/svg"><text class="col-label" x="8" y="14">Front end</text><g class="node "><rect x="8" y="26" width="140" height="34" rx="6"/><text x="20" y="47">HTML and CSS templates</text></g><path class="arrow" d="M148 43H166M166 43V43M166 43H178"/><path class="arrow-head" d="M184 43l-7 -4v8z"/><text class="col-label" x="184" y="14">Back end</text><g class="node inst"><rect x="184" y="26" width="140" height="34" rx="6"/><text x="196" y="47">Flask app</text></g><path class="arrow" d="M324 43H342M342 43V43M342 43H354"/><path class="arrow-head" d="M360 43l-7 -4v8z"/><text class="col-label" x="360" y="14">Data</text><g class="node inst"><rect x="360" y="26" width="140" height="34" rx="6"/><text x="372" y="47">SQLite</text></g></svg></figure>
-    <!-- TODO(Luis): app.py was not read; add routes and table names if you want them shown. -->
+
   </section>
   <section class="case-block"><h2>Tools</h2><ul class="tags" style="margin:0;padding:0"><li>Python</li><li>Flask</li><li>SQLite</li><li>HTML and CSS</li></ul></section>
-  <section class="case-block"><h2>What I built</h2><div><ul class="plain"><li>Customer management.</li><li>Service visit tracking.</li><li>Payment tracking, paid and unpaid.</li><li>A dashboard with total customers, total revenue and unpaid jobs.</li></ul><!-- TODO(Luis): add a screenshot and run instructions (the README How to Run section). --></div></section>
+  <section class="case-block"><h2>What I built</h2><div><ul class="plain"><li>Customer management.</li><li>Service visit tracking.</li><li>Payment tracking, paid and unpaid.</li><li>A dashboard with total customers, total revenue and unpaid jobs.</li></ul></div></section>
   <section class="case-block"><h2>Source</h2><div><p><a href="https://github.com/MrDataG/lawncare-saas-app" rel="noopener noreferrer" target="_blank">github.com/MrDataG/lawncare-saas-app</a></p></div></section>
 </div>
 </main>
@@ -70,7 +70,7 @@
     <ul>
       <li><a href="../index.html#projects">Projects</a></li>
       <li><a class="social" href="https://github.com/MrDataG" rel="noopener noreferrer" target="_blank" aria-label="GitHub"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.921.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a></li>
-      <li><a class="social" href="https://www.linkedin.com/in/LINKEDIN_TODO" rel="noopener noreferrer" target="_blank" aria-label="LinkedIn"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>LinkedIn</span></a></li>
+      <li><a class="social" href="https://www.linkedin.com/in/-luis-davila" rel="noopener noreferrer" target="_blank" aria-label="LinkedIn"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>LinkedIn</span></a></li>
       <li><a href="../privacy.html">Privacy</a></li>
       <li><a href="../terms.html">Terms</a></li>
     </ul>
